@@ -16,7 +16,7 @@ Control your Nordkapp / HeatGenie diesel heater from Home Assistant via Bluetoot
 - **Action Buttons** - Clear error, start ventilation mode
 - **Auto-Discovery** - Automatic detection of heater via BLE
 - **Bluetooth LE** - Direct local connection, no cloud required
-- **Multi-language** - Polish, English, German, Spanish
+- **Multi-language** - Polish, English, German, Spanish, French
 
 ## Supported Devices
 

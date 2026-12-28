@@ -1,0 +1,106 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nordkapp Heater",
+        "description": "Saisissez l'adresse MAC BLE de votre chauffage (ex. C1:01:7B:E7:FE:73)",
+        "data": {
+          "address": "Adresse MAC"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Nordkapp Heater",
+        "description": "Chauffage trouv\u00e9 : {name}. Confirmez pour l'ajouter."
+      }
+    },
+    "error": {
+      "invalid_mac": "Format d'adresse MAC non valide"
+    },
+    "abort": {
+      "already_configured": "Ce chauffage est d\u00e9j\u00e0 configur\u00e9"
+    }
+  },
+  "entity": {
+    "climate": {
+      "heater": {
+        "name": "Chauffage",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "auto": "Automatique",
+              "manual": "Manuel",
+              "start_stop": "Start-Stop"
+            }
+          }
+        }
+      }
+    },
+    "fan": {
+      "gear": {
+        "name": "Niveau de puissance"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Marche/arr\u00eat"
+      }
+    },
+    "sensor": {
+      "ambient_temp": {
+        "name": "Temp\u00e9rature ambiante"
+      },
+      "shell_temp": {
+        "name": "Temp\u00e9rature du carter"
+      },
+      "voltage": {
+        "name": "Tension de la batterie"
+      },
+      "fan_rpm": {
+        "name": "Vitesse du ventilateur"
+      },
+      "pump_freq": {
+        "name": "Fr\u00e9quence de la pompe"
+      },
+      "heater_state": {
+        "name": "\u00c9tat du chauffage"
+      },
+      "error_code": {
+        "name": "Code d'erreur"
+      },
+      "altitude": {
+        "name": "Altitude"
+      },
+      "target_temp": {
+        "name": "Temp\u00e9rature de consigne"
+      },
+      "gear_level": {
+        "name": "Niveau de puissance"
+      }
+    },
+    "binary_sensor": {
+      "running": {
+        "name": "En marche"
+      },
+      "error_active": {
+        "name": "Erreur"
+      },
+      "glow_plug": {
+        "name": "Bougie de pr\u00e9chauffage"
+      },
+      "pump_active": {
+        "name": "Pompe"
+      },
+      "fan_active": {
+        "name": "Ventilateur"
+      }
+    },
+    "button": {
+      "clear_error": {
+        "name": "Effacer l'erreur"
+      },
+      "ventilation": {
+        "name": "Ventilation"
+      }
+    }
+  }
+}
